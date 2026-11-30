@@ -3,11 +3,23 @@
 A tiny macOS menu bar app: keep your Mac awake for a chosen duration, then pause
 whatever is playing and put the Mac to sleep (or just turn the screen off).
 
+## Install
+
+1. Download `AutoSleep-<version>.zip` from the [latest release](https://github.com/PaulSaerens/autosleep/releases/latest)
+   (universal: Apple Silicon + Intel, macOS 13+).
+2. Unzip and move `AutoSleep.app` to `/Applications`.
+3. The app is not notarized, so macOS blocks the first launch. Either
+   right-click → **Open** → **Open**, or run:
+   ```sh
+   xattr -dr com.apple.quarantine /Applications/AutoSleep.app
+   ```
+
 ## Build & run
 
 ```sh
 ./scripts/build-app.sh            # builds build/AutoSleep.app
 ./scripts/build-app.sh --install  # also copies it to /Applications and launches it
+./scripts/build-app.sh --release  # universal build + build/AutoSleep-<version>.zip
 ```
 
 Requires macOS 13+ and Xcode / Swift command line tools.
