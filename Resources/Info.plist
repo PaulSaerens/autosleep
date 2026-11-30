@@ -9,6 +9,8 @@
 		<string>en</string>
 		<string>fr</string>
 	</array>
+	<key>CFBundleIconFile</key>
+	<string>AppIcon</string>
 	<key>CFBundleName</key>
 	<string>AutoSleep</string>
 	<key>CFBundleDisplayName</key>

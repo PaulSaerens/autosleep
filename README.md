@@ -24,6 +24,9 @@ whatever is playing and put the Mac to sleep (or just turn the screen off).
 
 Requires macOS 13+ and Xcode / Swift command line tools.
 
+The app icon is drawn in code: edit `scripts/make-icon.swift`, then run
+`swift scripts/make-icon.swift` to regenerate `Resources/AppIcon.icns`.
+
 ## How it works
 
 | Piece | File | Mechanism |
