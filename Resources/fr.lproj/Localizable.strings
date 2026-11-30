@@ -1,0 +1,20 @@
+/* Status */
+"Awake until %@" = "Éveillé jusqu’à %@";
+"Normal sleep settings" = "Veille normale";
+"Cancel" = "Annuler";
+
+/* Duration picker */
+"until %@" = "jusqu’à %@";
+"Keep awake for %@" = "Rester éveillé %@";
+"Restart for %@" = "Relancer pour %@";
+
+/* End action */
+"When time is up" = "À la fin du minuteur";
+"Sleep Mac" = "Suspendre le Mac";
+"Screen off" = "Éteindre l’écran";
+"Pause music & videos" = "Mettre en pause musique et vidéos";
+
+/* Footer */
+"Launch at login" = "Ouvrir au démarrage";
+"Sleep now" = "Suspendre maintenant";
+"Quit" = "Quitter";
