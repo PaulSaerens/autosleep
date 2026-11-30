@@ -5,7 +5,7 @@ whatever is playing and put the Mac to sleep (or just turn the screen off).
 
 ## Install
 
-1. Download `AutoSleep-<version>.zip` from the [latest release](https://github.com/PaulSaerens/autosleep/releases/latest)
+1. Download [`release/AutoSleep-1.0.zip`](release/AutoSleep-1.0.zip?raw=1)
    (universal: Apple Silicon + Intel, macOS 13+).
 2. Unzip and move `AutoSleep.app` to `/Applications`.
 3. The app is not notarized, so macOS blocks the first launch. Either
